@@ -1,16 +1,23 @@
 import React from 'react'
 import { useNavigate } from 'react-router-dom'
+import { motion } from 'framer-motion'
 
 const LandingPage = () => {
   const navigate = useNavigate()
 
   return (
+   
     <main className="min-h-[calc(100vh-120px)] flex items-center justify-center px-6 py-20">
+      <motion.div
+      initial = {{opacity:0, y:30}}
+      animate = {{opacity:1, y:0}}
+      >
+
       <div className="w-full max-w-3xl text-center rounded-2xl bg-gradient-to-b from-blue-900 to-blue-950 p-12 shadow-lg">
         <h1 className="m-0 text-transparent bg-clip-text bg-gradient-to-r from-violet-400 via-cyan-300 to-emerald-300 text-[clamp(2.25rem,5vw,4.5rem)] leading-none font-extrabold drop-shadow-[0_8px_30px_rgba(124,92,255,0.12)]">
-          AI Sketch Generators
+          AI Sketch Generator
         </h1>
-+
+
         <p className="mt-4 text-slate-300 text-lg">Turn simple prompts into creative sketches instantly. Fast, playful, and surprisingly powerful.</p>
 
         <div className="mt-8 flex justify-center">
@@ -26,6 +33,7 @@ const LandingPage = () => {
           </button>
         </div>
       </div>
+      </motion.div>
     </main>
   )
 }
