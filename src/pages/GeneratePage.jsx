@@ -1,9 +1,13 @@
-import React from 'react'
+import React, { useState } from 'react'
 import IdeaForm from '../components/IdeaForm';
 import ImagePreview from '../components/ImagePreview';
 import InkLoader from '../components/InkLoader';
 
 const GeneratePage = () => {
+
+  const[image, setImage] = useState(null);
+  const[loading, setLoading] = useState(false);
+  const[error, setError] = useState("");
 
   const handleGenerate = (prompt) => {
     console.log(prompt)
