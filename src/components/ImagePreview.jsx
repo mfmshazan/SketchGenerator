@@ -1,7 +1,8 @@
-import { div, p } from 'framer-motion/client'
 import React from 'react'
 
 const ImagePreview = ({image, error}) => {
+
+  //console.log(image)
 
     if(error){
         return <p className='text-red-700'>{error}</p>
